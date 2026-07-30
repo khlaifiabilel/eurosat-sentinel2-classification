@@ -11,7 +11,7 @@ pretrained checkpoint, automated test suite, or CI workflow. The checked-in code
 performs **image-level classification, not semantic segmentation**: each image
 receives one class label, and no pixel masks or segmentation model are present.
 
-The repository name mentions segmentation, and the bundled EuroSAT paper
+The former repository name mentioned segmentation, and the bundled EuroSAT paper
 discusses possible mapping applications, but those are not implemented here.
 
 ## Task and model
@@ -67,8 +67,8 @@ Use an isolated environment with an interpreter compatible with the pinned
 packages. Python 3.9 matches the checked-in notebook metadata:
 
 ```bash
-git clone https://github.com/khlaifiabilel/eurosat-sentinel2-segmentation.git
-cd eurosat-sentinel2-segmentation
+git clone https://github.com/khlaifiabilel/eurosat-sentinel2-classification.git
+cd eurosat-sentinel2-classification
 python3.9 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
