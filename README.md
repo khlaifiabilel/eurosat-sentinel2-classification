@@ -270,14 +270,13 @@ The official dataset repository is
 
 ## License
 
-**No license file or source-code license declaration is present in this
-repository.** Copyright therefore remains with the respective rights holders,
-and no open-source permission for using, modifying, or redistributing the
-repository code or bundled paper should be inferred.
+The original source code in this repository is available under the MIT License;
+see [`LICENSE`](LICENSE). That license does not grant rights to third-party
+materials, including the bundled EuroSAT paper or downloaded dataset content.
 
 The dataset is separate from this repository. The official EuroSAT repository
 states that the dataset is under the MIT License and also directs users to the
 [Copernicus Sentinel data legal
 notice](https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice).
-Verify the current dataset and Sentinel terms for the intended use. Those terms
-do not license this repository's source code or its bundled PDF.
+Verify the current dataset and Sentinel terms for the intended use. The
+repository MIT license does not replace those terms or license the bundled PDF.
